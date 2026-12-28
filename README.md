@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=700&color=0891B2&center=true&vCenter=true&width=680&lines=Construyo%20productos%20completos%2C%20no%20ejercicios;.NET%20%2B%20Angular%20de%20d%C3%ADa%2C%20mis%20apps%20de%20noche;Poor%20Collector%20%C2%B7%20Wau%20%C2%B7%20Trnsprtr;Getafe%2C%20Madrid" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Ver_demo-0891b2?style=for-the-badge&labelColor=1c1917)](https://angell1tr0.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0891b2?style=for-the-badge&logo=linkedin&labelColor=1c1917)](https://www.linkedin.com/in/angel-torija-84720a259/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0891b2?style=for-the-badge&logo=linkedin&labelColor=1c1917)](https://www.linkedin.com/in/angel-torija-sanchez-jara-84720a259/)
 [![Email](https://img.shields.io/badge/Email-angeltorija4@gmail.com-0891b2?style=for-the-badge&logo=gmail&labelColor=1c1917)](mailto:angeltorija4@gmail.com)
 
 📍 Getafe, Madrid · 🇪🇸 Español · 🇬🇧 English

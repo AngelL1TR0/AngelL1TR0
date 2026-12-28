@@ -60,10 +60,10 @@ Tres productos propios en construcción con **.NET + Angular**, cada uno nacido 
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=AngelL1TR0&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)](https://github.com/AngelL1TR0)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AngelL1TR0&layout=compact&langs_count=6&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true)](https://github.com/AngelL1TR0)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=AngelL1TR0&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)](https://github.com/AngelL1TR0)
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AngelL1TR0&layout=compact&langs_count=6&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true)](https://github.com/AngelL1TR0)
 
-![Gráfico de actividad](https://github-readme-activity-graph.vercel.app/graph?username=AngelL1TR0&bg_color=1c1917&color=0891b2&line=0891b2&point=ffffff&area=true&hide_border=true)
+![Racha de contribuciones](https://streak-stats.demolab.com?user=AngelL1TR0&background=1c1917&ring=0891b2&fire=0891b2&currStreakLabel=0891b2&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af&hide_border=true)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelL1TR0/AngelL1TR0/output/github-contribution-grid-snake-dark.svg" />
